@@ -24,7 +24,7 @@ function AboutPage() {
       <section className="container-page pt-16 pb-20">
         <Reveal><p className="eyebrow">About us</p></Reveal>
         <Reveal delay={120}>
-          <h1 className="display-xl mt-6 text-bronze-deep max-w-4xl">
+          <h1 className="display-lg mt-6 text-bronze-deep max-w-4xl">
             A quiet sanctuary, <span className="display-italic">carefully built</span> over a decade.
           </h1>
         </Reveal>
@@ -32,7 +32,7 @@ function AboutPage() {
 
       <section className="container-page grid lg:grid-cols-12 gap-12 items-start">
         <Reveal className="lg:col-span-7">
-          <img src={about} alt="Interior of Aurelia's Marylebone spa" width={1280} height={1280} className="rounded-[2rem] w-full object-cover shadow-soft" />
+          <img src={about} alt="Interior of Aurelia's Marylebone spa" width={1280} height={1280} className="rounded-[2rem] w-full object-cover shadow-soft aspect-[3/2]" />
         </Reveal>
         <div className="lg:col-span-5 lg:pt-8">
           <Reveal>
@@ -109,8 +109,8 @@ function AboutPage() {
             {therapists.map((t, i) => (
               <Reveal key={t.name} delay={i * 120}>
                 <article className="group">
-                  <div className="aspect-[4/5] overflow-hidden rounded-2xl">
-                    <img src={t.image} alt={t.name} width={832} height={1024} loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <div className="aspect-[1/1] overflow-hidden rounded-2xl">
+                    <img src={t.image} alt={t.name} width={400} height={400} loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
                   <div className="mt-5">
                     <h3 className="font-display text-2xl text-bronze-deep">{t.name}</h3>

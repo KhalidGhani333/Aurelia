@@ -121,10 +121,12 @@ function ContactPage() {
           <Reveal delay={240}>
             <div className="rounded-3xl overflow-hidden h-64 bg-secondary border border-border">
               <iframe
-                title="Aurelia Marylebone location"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=-0.158,51.516,-0.146,51.522&layer=mapnik"
+                title="Aurelia Marylebone Google Map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.0123533810143!2d-0.15392688422960627!3d51.52097337963953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761ac68a98c8f5%3A0xcf8e02d4b9a0c0a8!2s42%20Chiltern%20St%2C%20London%20W1U%207QJ%2C%20UK!5e0!3m2!1sen!2s!4v1678901234567!5m2!1sen!2s"
                 className="w-full h-full"
                 loading="lazy"
+                allowFullScreen={true}
+                referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
           </Reveal>

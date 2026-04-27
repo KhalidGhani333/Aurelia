@@ -30,7 +30,7 @@ function HomePage() {
               <p className="eyebrow">Award-winning spa experience</p>
             </Reveal>
             <Reveal delay={120}>
-              <h1 className="display-xl mt-6 text-bronze-deep">
+              <h1 className="display-lg mt-6 text-bronze-deep">
                 Elevate your <span className="display-italic text-bronze">well-being</span> with quiet luxury.
               </h1>
             </Reveal>
@@ -45,19 +45,6 @@ function HomePage() {
                 <Link to="/services" className="btn-ghost">Explore Services</Link>
               </div>
             </Reveal>
-            <Reveal delay={480}>
-              <div className="mt-12 flex items-center gap-6 text-sm text-muted-foreground">
-                <div className="flex -space-x-3">
-                  {[1,2,3].map((i) => (
-                    <div key={i} className="w-10 h-10 rounded-full bg-blush border-2 border-cream" />
-                  ))}
-                </div>
-                <div>
-                  <p className="text-bronze-deep font-medium">★★★★★ 4.9 / 5</p>
-                  <p>from 2,400+ verified guests</p>
-                </div>
-              </div>
-            </Reveal>
           </div>
 
           <div className="lg:col-span-6 relative">
@@ -69,7 +56,7 @@ function HomePage() {
                 alt="A woman receiving a facial treatment in a candle-lit Aurelia spa room"
                 width={1536}
                 height={1280}
-                className="relative rounded-[2rem] shadow-elevated object-cover w-full aspect-[4/5]"
+                className="relative rounded-[2rem] shadow-elevated object-cover w-full aspect-[3/2]"
               />
               <div className="absolute -bottom-6 -left-6 bg-cream rounded-2xl shadow-soft p-5 w-56 hidden md:block">
                 <p className="text-xs uppercase tracking-[0.18em] text-bronze">Today's ritual</p>
@@ -126,7 +113,7 @@ function HomePage() {
           {services.map((s, i) => (
             <Reveal key={s.slug} delay={i * 100} as="article">
               <Link to="/services" className="card-soft block overflow-hidden h-full">
-                <div className="aspect-[4/5] overflow-hidden">
+                <div className="aspect-[3/4] overflow-hidden">
                   <img
                     src={s.image}
                     alt={s.title}
@@ -138,7 +125,7 @@ function HomePage() {
                 <div className="p-6">
                   <p className="text-xs uppercase tracking-[0.18em] text-bronze">{s.duration}</p>
                   <h3 className="font-display text-2xl text-bronze-deep mt-2">{s.title}</h3>
-                  <p className="text-sm text-muted-foreground mt-2 leading-relaxed">{s.summary}</p>
+                  <p className="text-sm text-muted-foreground mt-2 leading-relaxed line-clamp-2">{s.summary}</p>
                   <p className="text-sm text-bronze-deep font-medium mt-4">{s.price} →</p>
                 </div>
               </Link>

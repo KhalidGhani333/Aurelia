@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import logo from "../assets/logo.png";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -36,8 +37,7 @@ export function Header() {
     >
       <div className="container-page flex items-center justify-between h-20">
         <Link to="/" className="flex items-center gap-2 group">
-          <span className="w-9 h-9 rounded-full bg-bronze-deep text-cream grid place-items-center font-display text-lg italic">A</span>
-          <span className="font-display text-2xl tracking-tight text-bronze-deep">Aurelia</span>
+          <img src={logo} alt="Aurelia Logo" className="h-16 lg:h-24 w-auto object-contain" />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-9">

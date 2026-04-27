@@ -58,8 +58,8 @@ function JournalPage() {
           {rest.map((j, i) => (
             <Reveal key={j.slug} delay={i * 100} as="article">
               <Link to="/journal" className="block group">
-                <div className="aspect-[4/3] overflow-hidden rounded-2xl">
-                  <img src={j.image} alt={j.title} width={1024} height={768} loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <div className="aspect-[3/2] overflow-hidden rounded-2xl">
+                  <img src={j.image} alt={j.title} width={600} height={400} loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                 </div>
                 <p className="text-xs uppercase tracking-[0.18em] text-bronze mt-5">{j.date} · {j.minutes} min read</p>
                 <h3 className="font-display text-2xl text-bronze-deep mt-2 group-hover:text-bronze transition-colors">{j.title}</h3>

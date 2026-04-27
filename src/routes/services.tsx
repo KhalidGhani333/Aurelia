@@ -22,7 +22,7 @@ function ServicesPage() {
       <section className="container-page pt-16 pb-12">
         <Reveal><p className="eyebrow">Treatments & rituals</p></Reveal>
         <Reveal delay={120}>
-          <h1 className="display-xl mt-6 text-bronze-deep max-w-4xl">
+          <h1 className="display-lg mt-6 text-bronze-deep max-w-4xl">
             Treatments shaped <span className="display-italic">around you.</span>
           </h1>
         </Reveal>
@@ -38,8 +38,8 @@ function ServicesPage() {
           <Reveal key={s.slug} delay={i * 80} as="article">
             <div className={`grid lg:grid-cols-12 gap-10 items-center ${i % 2 === 1 ? "lg:[&>div:first-child]:order-2" : ""}`}>
               <div className="lg:col-span-6">
-                <div className="aspect-[4/5] overflow-hidden rounded-[2rem] shadow-soft">
-                  <img src={s.image} alt={s.title} width={1024} height={1280} loading="lazy" className="w-full h-full object-cover" />
+                <div className="aspect-[4/3] overflow-hidden rounded-[2rem] shadow-soft">
+                  <img src={s.image} alt={s.title} loading="lazy" className="w-full h-full object-cover" />
                 </div>
               </div>
               <div className="lg:col-span-6">

@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
+import logo from "../assets/logo.png";
 
 export function Footer() {
   const [email, setEmail] = useState("");
@@ -7,12 +8,11 @@ export function Footer() {
 
   return (
     <footer className="bg-bronze-deep text-cream mt-24">
-      <div className="container-page py-20">
+      <div className="container-page py-12">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-8">
           <div className="lg:col-span-5">
             <Link to="/" className="flex items-center gap-2">
-              <span className="w-10 h-10 rounded-full bg-cream text-bronze-deep grid place-items-center font-display text-xl italic">A</span>
-              <span className="font-display text-3xl">Aurelia</span>
+              <img src={logo} alt="Aurelia Logo" className="h-20 lg:h-28 w-auto object-contain brightness-0 invert" />
             </Link>
             <p className="mt-6 max-w-md text-cream/75 leading-relaxed">
               A modern London sanctuary for ritual, restoration and considered wellness. Born from a love of botanical apothecary and quiet luxury.
@@ -77,14 +77,8 @@ export function Footer() {
             </div>
           </div>
         </div>
-
-        <div className="mt-16 pt-8 border-t border-cream/15 flex flex-col md:flex-row justify-between gap-4 text-xs text-cream/55">
-          <p>© {new Date().getFullYear()} Aurelia Spa & Wellness Ltd. Registered in England & Wales · 12345678</p>
-          <div className="flex gap-6">
-            <a href="#" className="link-underline">Privacy</a>
-            <a href="#" className="link-underline">Terms</a>
-            <a href="#" className="link-underline">Cookies</a>
-          </div>
+        <div className="mt-16 pt-4 border-t border-cream/15 flex flex-col md:flex-row justify-between gap-4 text-xs text-cream/55">
+          <p><a href="https://axistechgroup.com/" target="_blank" rel="noopener noreferrer" className="hover:text-cream transition-colors">Powered By AxisTechGroup</a></p>
         </div>
       </div>
     </footer>

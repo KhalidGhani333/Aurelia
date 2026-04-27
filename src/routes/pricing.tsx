@@ -23,7 +23,7 @@ function PricingPage() {
       <section className="container-page pt-16 pb-12 text-center max-w-3xl mx-auto">
         <Reveal><p className="eyebrow justify-center">Pricing & memberships</p></Reveal>
         <Reveal delay={120}>
-          <h1 className="display-xl mt-6 text-bronze-deep">
+          <h1 className="display-lg mt-6 text-bronze-deep">
             Considered pricing for <span className="display-italic">premium spa care.</span>
           </h1>
         </Reveal>
@@ -39,7 +39,7 @@ function PricingPage() {
           {plans.map((p, i) => (
             <Reveal key={p.name} delay={i * 100}>
               <article
-                className={`rounded-3xl p-8 h-full flex flex-col border transition-all ${
+                className={`rounded-3xl p-8 flex flex-col border transition-all ${
                   p.featured
                     ? "bg-bronze-deep text-cream border-bronze-deep shadow-elevated lg:scale-105"
                     : "bg-card border-border"
@@ -62,20 +62,9 @@ function PricingPage() {
                   <div>
                     <p className={`text-xs uppercase tracking-[0.18em] mb-3 ${p.featured ? "text-blush" : "text-bronze"}`}>What you receive</p>
                     <ul className="space-y-2 text-sm">
-                      {p.receive.map((r) => (
+                      {p.receive.slice(0, 3).map((r) => (
                         <li key={r} className="flex gap-2">
                           <span className={p.featured ? "text-blush" : "text-bronze"}>◆</span>
-                          <span>{r}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div>
-                    <p className={`text-xs uppercase tracking-[0.18em] mb-3 ${p.featured ? "text-blush" : "text-bronze"}`}>Member privileges</p>
-                    <ul className="space-y-2 text-sm">
-                      {p.perks.map((r) => (
-                        <li key={r} className="flex gap-2">
-                          <span className={p.featured ? "text-blush" : "text-bronze"}>○</span>
                           <span>{r}</span>
                         </li>
                       ))}
@@ -110,7 +99,7 @@ function PricingPage() {
           </div>
           <div className="lg:col-span-8">
             <ul className="space-y-3">
-              {faqs.map((f, i) => {
+              {faqs.slice(0, 3).map((f, i) => {
                 const open = openFaq === i;
                 return (
                   <Reveal as="li" key={f.q} delay={i * 60}>
